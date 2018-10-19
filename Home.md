@@ -1,23 +1,25 @@
 # pomodoro perl script with citations
 
- ` Fri Oct 19 15:11:52 CEST 2018`
 
-  `■■ BEGIN ■■ `
+Fri Oct 19 15:11:52 CEST 2018  
 
-  `■   1  ■   2  ■   3  ■   4  ■   5  ■`
-  `■   6  ■   7  ■   8  ■   9  ■  10  ■`
-  `■  11  ■  12  ■  13  ■  14  ■  15  ■`
-  `■  16  ■  17  ■  18  ■  19  ■  20  ■`
-  `■  21  ■  22  ■  23  ■  24  ■  25  ■`
+ ■■ BEGIN ■■   
 
-  `■■ QUOTE ■■ `
+ ■   1  ■   2  ■   3  ■   4  ■   5  ■  
+ ■   6  ■   7  ■   8  ■   9  ■  10  ■  
+ ■  11  ■  12  ■  13  ■  14  ■  15  ■  
+ ■  16  ■  17  ■  18  ■  19  ■  20  ■  
+ ■  21  ■  22  ■  23  ■  24  ■  25  ■  
 
- `It(mastering)’s knowing what you are doing.  -- Joesgoals.com`
+ ■■ QUOTE ■■   
 
-  `■■  PAUSE  ■■ `
+It(mastering)’s knowing what you are doing.  -- Joesgoals.com  
 
-  `■  1   ■  2   ■  3   ■  4   ■  5   ■`
+ ■■  PAUSE  ■■   
+
+ ■  1   ■  2   ■  3   ■  4   ■  5   ■  
 
 
-  `■■  END  ■■ `
+ ■■  END  ■■   
+
 
