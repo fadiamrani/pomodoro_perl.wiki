@@ -20,5 +20,6 @@ It(mastering)’s knowing what you are doing.  -- Joesgoals.com
  ■  1   ■  2   ■  3   ■  4   ■  5   ■  
 
 
- ■■  END  ■■   ```
+ ■■  END  ■■
+```
 
