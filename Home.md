@@ -1,7 +1,7 @@
 # pomodoro perl script with citations
 
-`
-Fri Oct 19 15:11:52 CEST 2018  
+
+```Fri Oct 19 15:11:52 CEST 2018  
 
  ■■ BEGIN ■■   
 
@@ -20,6 +20,5 @@ It(mastering)’s knowing what you are doing.  -- Joesgoals.com
  ■  1   ■  2   ■  3   ■  4   ■  5   ■  
 
 
- ■■  END  ■■   
-`
+ ■■  END  ■■   ```
 
